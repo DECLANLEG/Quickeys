@@ -1,0 +1,14 @@
+WELCOME TO THE QUICKEYS INSTALLATION
+
+Thank you for choosing Quickeys, your professional AI productivity sidebar.
+
+BEFORE YOU PROCEED:
+- This application will create a local configuration folder in your AppData directory to ensure your AI login sessions persist across restarts.
+- Please ensure you have an active internet connection to access the integrated AI platforms (Gemini, ChatGPT, Claude, and Grok).
+
+SYSTEM REQUIREMENTS:
+- Windows 10 or 11
+- Minimal system resources
+- Stable internet connection
+
+Click 'Next' to begin the installation process.
